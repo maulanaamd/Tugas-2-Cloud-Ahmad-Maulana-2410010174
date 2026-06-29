@@ -1,0 +1,11 @@
+const express = require('express');
+const app = express();
+const PORT = 3000;
+
+app.get('/', (req, res) => {
+  res.send('<h1>Hello from Docker + Node.js!</h1><p>Aplikasi Express berjalan di dalam container.</p>');
+});
+
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
